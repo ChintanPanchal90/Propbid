@@ -1,0 +1,28 @@
+export type Property = {
+  id: number;
+  title: string;
+  location: string;
+  city: string;
+  bank: string;
+  bank_branch: string;
+  reserve_price: number;
+  auction_date: string;
+  auction_time: string;
+  type: string;
+  emd: string;
+  emd_deadline: string;
+  area: string;
+  possession: string;
+  floor: string;
+  total_floors: number;
+  bedrooms: number;
+  bathrooms: number;
+  parking: string;
+  age: string;
+  description: string;
+  contact_email: string;
+  contact_phone: string;
+  highlights: string[];
+  active: boolean;
+  created_at: string;
+};
